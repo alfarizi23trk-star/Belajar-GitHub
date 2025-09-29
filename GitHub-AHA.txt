@@ -4,3 +4,4 @@ Untuk belajar github harus mengetahui beberapa terminologi berikut:
 3. Merge
 4. Branch
 5. Clone
+6. Delete
